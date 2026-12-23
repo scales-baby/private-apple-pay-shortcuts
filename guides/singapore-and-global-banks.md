@@ -61,13 +61,14 @@ Hoard reads every amount as your home currency, so switch the automation off whe
 
 | Bank | Works in Apple Pay | Card alerts start at | Where to change them |
 |---|---|---|---|
-| DBS and POSB | [Visa, Mastercard and American Express](https://www.dbs.com.sg/personal/card-services/apple-pay) | [S$500](https://www.dbs.com.sg/personal/support/bank-ibanking-notification-alerts.html) | digibank: More › App & Security Settings › Manage Notifications › Cards |
-| OCBC | [Visa and Mastercard](https://support.apple.com/en-us/102897) | [S$500](https://www.ocbc.com/personal-banking/help-and-support/digital-banking/mobilepush) | OCBC app: More › Profile & app settings › Manage Notifications › e-Alerts |
+| DBS and POSB | [DBS: Visa, Mastercard, and American Express credit cards. POSB: Mastercard](https://support.apple.com/en-sg/102897) | [S$500](https://www.dbs.com.sg/personal/support/bank-ibanking-notification-alerts.html) | digibank: More › App & Security Settings › Manage Notifications › Cards |
+| OCBC | [Visa and Mastercard](https://support.apple.com/en-sg/102897) | [S$500](https://www.ocbc.com/personal-banking/help-and-support/digital-banking/mobilepush) | OCBC app: More › Profile & app settings › Manage Notifications › e-Alerts |
 | UOB | [Visa and Mastercard](https://www.uob.com.sg/personal/digital-banking/apple-pay.page) | [S$500](https://www.uob.com.sg/personal/cards/services/card-alerts.page) | UOB TMRW: Services › Notification settings |
 
 Your tap automation doesn't depend on these alerts. Lower them if you also want a nudge for online orders and physical cards.
 
 - **PayLah!** The PayLah! wallet pays by QR code, PayNow or online checkout, so there's no Wallet tap to catch. The separate [DBS TravelLah! Debit Card](https://www.dbs.com.sg/personal/cards/debit-cards/travellah) can go in Apple Pay, and its taps can be caught.
+- **TravelLah! overseas.** DBS charges this card in SGD, but a tap abroad may log the local amount, which Hoard would read as SGD. Switch the automation off while you travel. Log the SGD amount from PayLah!, under **View all transactions**.
 - **PayNow, SGQR and NETS.** These don't go through Wallet either. Log them by hand.
 - **Buses and trains.** SimplyGo [works out the fare after you tap](https://simplygo.com.sg/faqs/cards-and-charms/simplygo/contactless-bank-cards/) and can combine several rides into one charge. Log it from your statement.
 
