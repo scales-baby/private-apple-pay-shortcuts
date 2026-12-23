@@ -24,7 +24,9 @@ This is the most important thing you can report. Add the rewritten message to `v
 3. Update your bank's pattern in `recipes/bank-alerts.md`, because the tests read that page. For a new bank, also add it to the `Bank` type in both languages and to the pattern choice in `parser.test.ts`.
 4. Run `npm test` and `swift test`.
 
-Templates must start at `^` or `{PRE}`, and must name the bank or set `needsHint`. Please don't loosen a security pattern to make a spend pass.
+For a PayNow email, use `vectors/paynow-spends.json`, `typescript/paynow.ts`, the matching Swift file and `docs/singapore-paynow-setup.md` instead.
+
+In `parser.ts`, templates must start at `^` or `{PRE}`, and must name the bank or set `needsHint`. Please don't loosen a security pattern to make a spend pass.
 
 ## You're changing a page
 

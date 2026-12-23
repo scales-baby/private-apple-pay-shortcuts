@@ -2,6 +2,8 @@
 
 Bank alerts can cover what taps miss, such as online orders and physical cards. They also share a channel with one-time codes, so this recipe checks for those first.
 
+For PayNow in Singapore, the [email setup](../docs/singapore-paynow-setup.md) is shorter.
+
 Treat it as an extra. If you log taps and alerts for the same card, you'll get two lines for one purchase. Use one or the other for each card.
 
 ## Choose a trigger

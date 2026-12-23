@@ -12,6 +12,8 @@
 //
 // swift/Sources/BankAlertParser/BankAlertParser.swift is the same thing in
 // Swift. The test suite fails if the two pattern lists drift apart.
+//
+// paynow.ts reuses these gates for PayNow emails.
 
 export type Bank = 'DBS' | 'OCBC' | 'UOB' | 'Chase' | 'Monzo';
 
@@ -176,19 +178,19 @@ export function normalise(raw: string): string {
     .trim();
 }
 
-function fold(text: string): string {
+export function fold(text: string): string {
   const plain = text.normalize('NFKD').toLowerCase().replace(/\p{Mn}+/gu, '').replace(/\n/g, ' ');
   return [...plain].map((ch) => LOOKALIKES.get(ch) ?? ch).join('').normalize('NFC');
 }
 
 // Gate 1.
-function looksLikeSecurityMessage(raw: string): boolean {
+export function looksLikeSecurityMessage(raw: string): boolean {
   const folded = fold(normalise(raw));
   const letters = folded.replace(/[^a-z0-9]+/g, '');
   return security.some((r) => r.test(folded)) || squeezed.some((r) => r.test(letters));
 }
 
-function readMoney(mark: string, digits: string, bank: Bank): { amount: string; currency: string } | null {
+export function readMoney(mark: string, digits: string, bank: Bank): { amount: string; currency: string } | null {
   const upper = mark.toUpperCase();
   // A bare "$" means US dollars only in Chase's own wording.
   const currency = MARKS[upper] ?? (CODES.has(upper) ? upper : upper === '$' && bank === 'Chase' ? 'USD' : null);
@@ -205,7 +207,7 @@ function readMoney(mark: string, digits: string, bank: Bank): { amount: string; 
 }
 
 // Gate 3, for the payee.
-function scrubPayee(raw: string): string | null {
+export function scrubPayee(raw: string): string | null {
   const name = scrub
     .reduce((text, r) => text.replace(r, ' '), raw)
     .replace(/\([ ()]*\)/g, ' ')
@@ -215,9 +217,11 @@ function scrubPayee(raw: string): string | null {
 }
 
 // Gate 3, for whatever follows the spend.
-function tailHoldsCode(tail: string): boolean {
+export function tailHoldsCode(tail: string): boolean {
   return scrub.some((r) => harmlessTail.reduce((text, h) => text.replace(h, ' '), tail).search(r) >= 0);
 }
+
+export const saysNotASpend = (text: string): boolean => notASpend.some((r) => r.test(fold(text)));
 
 /**
  * Pass `bank` when you know which app sent the alert. Wording that does not
@@ -228,7 +232,7 @@ export function parseBankAlert(raw: string, bank?: Bank): Result {
   if (raw.length > MAX_LENGTH) return no('unrecognised');
   if (looksLikeSecurityMessage(raw)) return no('security');
   const text = normalise(raw);
-  if (notASpend.some((r) => r.test(fold(text)))) return no('not-a-spend');
+  if (saysNotASpend(text)) return no('not-a-spend');
 
   for (const template of templates) {
     if (bank ? bank !== template.bank : template.needsHint) continue;

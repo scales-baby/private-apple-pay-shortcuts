@@ -1,0 +1,470 @@
+[
+  {
+    "id": "dbs-paynow-person",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-11-18T04:20:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T11:57+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-no-received-time",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-company",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: S$1,250.00\nFrom: DBS Savings Account A/C ending 1234\nTo: SAMPLE TRADING PTE. LTD. (UEN ending 123A)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-11-18T04:20:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "1250.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE. LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T11:57+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-with-reference",
+    "subject": "iBanking Alerts",
+    "text": "Transaction Ref: 1790000000000000000001C100000000000\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-11-18T04:20:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T11:57+08:00",
+      "reference": "1790000000000000000001C100000000000"
+    }
+  },
+  {
+    "id": "dbs-paynow-masked-reference",
+    "subject": "iBanking Alerts",
+    "text": "Transaction Ref: xxxxxxxxxxxxxxxx1111\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "posb-paynow",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD12.50\nFrom: POSB Savings Account A/C ending 1234\nTo: SAMPLE KOPI (UEN ending 123A)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-11-18T04:20:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "12.50",
+      "currency": "SGD",
+      "payee": "SAMPLE KOPI",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T11:57+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "posb-paynow-one-line",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer, We refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed. Date & Time: 18 Nov 11:57 (SGT) Amount: S$12.50 From: POSB Savings Account A/C ending 1234 To: SAMPLE KOPI (UEN ending 123A) If unauthorised, please call our DBS hotline. To view transaction details, please login to digibank. Thank you for banking with us. Yours faithfully DBS Bank Ltd This is an auto-generated message. Please do not reply to this email. DBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-11-18T04:20:00Z",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "12.50",
+      "currency": "SGD",
+      "payee": "SAMPLE KOPI",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T11:57+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-over-new-year",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 31 Dec. We are pleased to confirm that the transaction was completed.\nDate & Time: 31 Dec 23:59 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-12-31T16:02:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-12-31T23:59+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-arrives-weeks-late",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": "2026-12-20T04:20:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "dbs-paynow-other-footer",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, call 1800 111 1111 or (+65) 6111 1111.",
+    "receivedAt": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "paylah-paynow",
+    "subject": "Transaction Alerts",
+    "text": "Transaction Alerts\nProblems viewing this email? Select \"always display images\".\nTransaction Ref: IP100000000000000003\nDear Sir / Madam,\nWe refer to a PayNow Transfer dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time:\n18 Nov 12:15 (SGT)\nAmount:\nSGD8.80\nFrom:\nPayLah! Wallet (Mobile ending 1234)\nTo:\nAXXX DXXX (Mobile ending 1234)\nTo view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.\nPlease call DBS hotline immediately if this was an unauthorised transaction.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd",
+    "receivedAt": "2026-11-18T04:16:00Z",
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "8.80",
+      "currency": "SGD",
+      "payee": "AXXX DXXX",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-11-18T12:15+08:00",
+      "reference": "IP100000000000000003"
+    }
+  },
+  {
+    "id": "paylah-transfer",
+    "subject": "Transaction Alerts",
+    "text": "Transaction Alerts\nProblems viewing this email? Select \"always display images\".\nTransaction Ref: TF100000000000000002\nDear Sir / Madam,\nWe refer to your PayLah! Transfer dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time:\n18 Nov 12:15 (SGT)\nAmount:\nSGD12.00\nFrom:\nPayLah! Wallet (Mobile ending 1234)\nTo:\nAlex (Mobile ending 1234)\nTo view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.\nPlease call DBS hotline immediately if this was an unauthorised transaction.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "12.00",
+      "currency": "SGD",
+      "payee": "Alex",
+      "cardLast4": null,
+      "method": "PayLah!",
+      "paidAt": null,
+      "reference": "TF100000000000000002"
+    }
+  },
+  {
+    "id": "paylah-scan-and-pay",
+    "subject": "Transaction Alerts",
+    "text": "Transaction Alerts\nProblems viewing this email? Select \"always display images\".\nTransaction Ref: PLPE1000000000000001\nDear Sir / Madam,\nWe refer to your PayLah! Scan & Pay Transfer dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time:\n18 Nov 12:15 (SGT)\nAmount:\nSGD3.20\nFrom:\nPayLah! Wallet (Mobile ending 1234)\nTo:\nSAMPLE BAKERY (EAST)\nTo view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.\nPlease call DBS hotline immediately if this was an unauthorised transaction.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "3.20",
+      "currency": "SGD",
+      "payee": "SAMPLE BAKERY (EAST)",
+      "cardLast4": null,
+      "method": "PayLah!",
+      "paidAt": null,
+      "reference": "PLPE1000000000000001"
+    }
+  },
+  {
+    "id": "uob-paynow-company",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "200.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE. LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-09-18T17:33+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "uob-paynow-person",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 4.20 to AXX DXXX (Mobile ending 1234) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "4.20",
+      "currency": "SGD",
+      "payee": "AXX DXXX",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-09-18T17:33+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "uob-paynow-account-last",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 1,200.00 to ALEX DEMO at 12:05AM SGT, 1 Oct 26, on your a/c ending 1234. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "1200.00",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-10-01T00:05+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "uob-paynow-wrapped-line",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of S$7.00 to SAMPLE\nTRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "7.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE. LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-09-18T17:33+08:00",
+      "reference": null
+    }
+  },
+  {
+    "id": "ocbc-paynow-company",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nAmount : SGD 12.34\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "12.34",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T17:20+08:00",
+      "reference": "1000000000000017"
+    }
+  },
+  {
+    "id": "ocbc-paynow-table",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\n| Date | : 03 Mar 2026 |\n| Time | : 17:20 PM SGT |\n| Amount | : SGD 12.34 |\n| From your account | : Sample Account (-0000) |\n| Description | : DEMOREF1000000 |\n| Reference number | : 1000000000000017 |\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "12.34",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T17:20+08:00",
+      "reference": "1000000000000017"
+    }
+  },
+  {
+    "id": "ocbc-paynow-person",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to ALEX DEMO using his/her Mobile (+******1234)\n\nDate : 03 Mar 2026\nTime : 09:15 PM SGT\nAmount : SGD 240.00\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "240.00",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T21:15+08:00",
+      "reference": "1000000000000017"
+    }
+  },
+  {
+    "id": "ocbc-paynow-nric",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to AXX DXXX using his/her NRIC (-123A).\n\nDate : 03 Mar 2026\nTime : 12:02 PM SGT\nAmount : SGD 0.30\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : REF1000000001\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "0.30",
+      "currency": "SGD",
+      "payee": "AXX DXXX",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T12:02+08:00",
+      "reference": "REF1000000001"
+    }
+  },
+  {
+    "id": "ocbc-paynow-wrapped-line",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using \ntheir Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nAmount : SGD 12.34\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "12.34",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T17:20+08:00",
+      "reference": "1000000000000017"
+    }
+  },
+  {
+    "id": "ocbc-paynow-one-line",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer  The following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.  Date : 03 Mar 2026 Time : 17:20 PM SGT Amount : SGD 12.34 From your account : Sample Account (-0000) Description : lunch Reference number : 1000000000000017  If you have any questions, please call our Personal Banking hotline.",
+    "receivedAt": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "12.34",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": "2026-03-03T17:20+08:00",
+      "reference": "1000000000000017"
+    }
+  },
+  {
+    "id": "impossible-date",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 31 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "200.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE. LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "time-in-the-future",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "receivedAt": "2026-09-18T08:00:00Z",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "transfer",
+      "amount": "200.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRADING PTE. LTD",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  },
+  {
+    "id": "payee-holds-a-number",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: SAMPLE STALL 482913\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "receivedAt": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "42.50",
+      "currency": "SGD",
+      "payee": "SAMPLE STALL",
+      "cardLast4": null,
+      "method": "PayNow",
+      "paidAt": null,
+      "reference": null
+    }
+  }
+]

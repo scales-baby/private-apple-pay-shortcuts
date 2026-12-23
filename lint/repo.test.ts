@@ -30,7 +30,7 @@ for (const name of named('.md').filter((x) => x.startsWith('.github/ISSUE_TEMPLA
 }
 
 test('the checks found the files they are meant to read', () => {
-  for (const name of ['README.md', 'CHANGELOG.md', 'guides/singapore-and-global-banks.md', 'vectors/spends.json', '.github/workflows/test.yml', 'lint/repo.test.ts']) read(name);
+  for (const name of ['README.md', 'CHANGELOG.md', 'guides/singapore-and-global-banks.md', 'docs/singapore-paynow-setup.md', 'vectors/spends.json', 'vectors/paynow-spends.json', '.github/workflows/test.yml', 'lint/repo.test.ts']) read(name);
 });
 
 const vectorShapes: Record<string, Record<string, (value: unknown) => boolean>> = {
@@ -40,6 +40,12 @@ const vectorShapes: Record<string, Record<string, (value: unknown) => boolean>> 
   },
   'vectors/otp-rejection.json': { code: isText },
   'vectors/not-a-spend.json': { reason: isText },
+  'vectors/paynow-spends.json': {
+    subject: isText,
+    basis: (x) => ['public-parser', 'illustrative', 'contributor-seen'].includes(String(x)),
+    expect: (x) => typeof x === 'object' && x !== null,
+  },
+  'vectors/paynow-ignored.json': { subject: isText, reason: isText },
 };
 
 function isText(value: unknown): boolean {
@@ -67,9 +73,9 @@ test('the version matches the newest changelog entry', () => {
   assert.equal(read('CHANGELOG.md').match(/^## (\S+)/m)?.[1], version);
 });
 
-test('every guide and recipe can be reached from the README', () => {
+test('every doc, guide and recipe can be reached from the README', () => {
   const linked = new Set(links(read('README.md')).map((link) => link.target.split('#')[0]));
-  for (const name of named('.md').filter((x) => /^(?:guides|recipes)\//.test(x))) assert.ok(linked.has(name), name);
+  for (const name of named('.md').filter((x) => /^(?:docs|guides|recipes)\//.test(x))) assert.ok(linked.has(name), name);
 });
 
 test('every page that sends people to Hoard says who makes it', () => {

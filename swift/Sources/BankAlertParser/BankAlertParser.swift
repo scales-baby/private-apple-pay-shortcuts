@@ -146,23 +146,23 @@ public enum BankAlertParser {
 
     // Every pattern is a constant. One that does not compile must stop the
     // tests, because a dead pattern in the security list would let a code through.
-    private static func compile(_ pattern: String, _ options: NSRegularExpression.Options = []) -> NSRegularExpression {
+    static func compile(_ pattern: String, _ options: NSRegularExpression.Options = []) -> NSRegularExpression {
         do { return try NSRegularExpression(pattern: pattern, options: options) } catch { preconditionFailure("Bad pattern: \(pattern)") }
     }
 
     private static let securityRegex = security.map { compile($0) }
     private static let squeezedRegex = squeezed.map { compile($0) }
-    private static let notASpendRegex = notASpend.map { compile($0) }
+    static let notASpendRegex = notASpend.map { compile($0) }
     private static let templateRegex = templates.map { template in
         (template, compile(macros.reduce(template.pattern) { $0.replacingOccurrences(of: $1.0, with: $1.1) }, .caseInsensitive))
     }
 
-    private static func matchesAny(_ list: [NSRegularExpression], _ text: String) -> Bool {
+    static func matchesAny(_ list: [NSRegularExpression], _ text: String) -> Bool {
         let whole = NSRange(text.startIndex..., in: text)
         return list.contains { $0.firstMatch(in: text, range: whole) != nil }
     }
 
-    private static func replace(_ pattern: String, _ text: String, _ with: String) -> String {
+    static func replace(_ pattern: String, _ text: String, _ with: String) -> String {
         text.replacingOccurrences(of: pattern, with: with, options: .regularExpression)
     }
 
@@ -190,7 +190,7 @@ public enum BankAlertParser {
         return replace(" ?\n[ \n]*", replace(" +", String(out), " "), "\n").trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
-    private static func fold(_ text: String) -> String {
+    static func fold(_ text: String) -> String {
         var out = String.UnicodeScalarView()
         for scalar in text.decomposedStringWithCompatibilityMapping.lowercased().unicodeScalars
         where scalar.properties.generalCategory != .nonspacingMark {
@@ -200,12 +200,12 @@ public enum BankAlertParser {
     }
 
     // Gate 1.
-    private static func looksLikeSecurityMessage(_ raw: String) -> Bool {
+    static func looksLikeSecurityMessage(_ raw: String) -> Bool {
         let folded = fold(normalise(raw))
         return matchesAny(securityRegex, folded) || matchesAny(squeezedRegex, replace("[^a-z0-9]+", folded, ""))
     }
 
-    private static func readMoney(_ mark: String, _ digits: String, _ bank: Bank) -> (amount: String, currency: String)? {
+    static func readMoney(_ mark: String, _ digits: String, _ bank: Bank) -> (amount: String, currency: String)? {
         let upper = mark.uppercased()
         // A bare "$" means US dollars only in Chase's own wording.
         guard let currency = marks[upper] ?? (codes.contains(upper) ? upper : upper == "$" && bank == .chase ? "USD" : nil) else { return nil }
@@ -223,7 +223,7 @@ public enum BankAlertParser {
     }
 
     // Gate 3, for the payee.
-    private static func scrubPayee(_ raw: String) -> String? {
+    static func scrubPayee(_ raw: String) -> String? {
         var name = scrub.reduce(raw) { replace($1, $0, " ") }
         name = replace(" +", replace("[(][ ()]*[)]", name, " "), " ")
         name = replace("^[ *#.,:;/_-]+|[ *#.,:;/_-]+$", name, "")
@@ -231,7 +231,7 @@ public enum BankAlertParser {
     }
 
     // Gate 3, for whatever follows the spend.
-    private static func tailHoldsCode(_ tail: String) -> Bool {
+    static func tailHoldsCode(_ tail: String) -> Bool {
         let left = harmlessTail.reduce(tail) { replace("(?i)" + $1, $0, " ") }
         return scrub.contains { left.range(of: $0, options: .regularExpression) != nil }
     }

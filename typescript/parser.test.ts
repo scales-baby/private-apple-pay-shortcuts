@@ -140,7 +140,7 @@ test('a bare code dropped into a sample alert is never saved by the Shortcut', (
 });
 
 test('a shop name cannot break its CSV cell or start a formula', () => {
-  const pages = ['recipes/ios-27-shared-automation.md', 'recipes/ios-26-hand-built.md', 'recipes/bank-alerts.md'];
+  const pages = ['recipes/ios-27-shared-automation.md', 'recipes/ios-26-hand-built.md', 'recipes/bank-alerts.md', 'docs/singapore-paynow-setup.md'];
   for (const page of pages) {
     const regex = new RegExp(pattern('clean', read(page)).source, 'gu');
     for (const [raw, want] of [['=SUM(1)"\nSHOP, SG', 'SUM(1)SHOP, SG'], ['"=SUM(1)"', 'SUM(1)'], ['\n\t=1+1', '1+1'], ['7-DEMO MART', '7-DEMO MART']] as const) {

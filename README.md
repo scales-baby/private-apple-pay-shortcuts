@@ -2,6 +2,8 @@
 
 Log your Apple Pay taps to a file you own, using only Apple's Shortcuts app. No bank password, no account, no server. It stays on your phone if you save the file there. iCloud Drive is optional.
 
+In Singapore, you can also log PayNow payments from your bank's alert emails.
+
 If you write code, there's also a small bank alert parser in TypeScript and Swift. It throws one-time codes away before it reads anything else, and it comes with test messages so you can check that yourself.
 
 ## Pick your path
@@ -9,6 +11,7 @@ If you write code, there's also a small bank alert parser in TypeScript and Swif
 | You want to | Go to |
 |---|---|
 | Start with your country: Singapore, US, UK or Australia | [5-minute setup guide](guides/singapore-and-global-banks.md) |
+| Log PayNow from DBS, POSB, PayLah!, UOB or OCBC | [PayNow setup](docs/singapore-paynow-setup.md) |
 | Send taps to a budgeting app instead of a file | [Hoard setup](guides/singapore-and-global-banks.md#send-to-hoard). Hoard is our own app. |
 | Log taps on iOS 27 | [iOS 27 recipe](recipes/ios-27-shared-automation.md) |
 | Log taps on iOS 26 | [iOS 26 recipe](recipes/ios-26-hand-built.md) |
@@ -34,7 +37,8 @@ The automation runs when you tap your iPhone to pay. That's all it sees.
 | Apple Pay online or inside an app | No |
 | Physical card, even the same card | No |
 | Card number typed into a website | No |
-| Cash and bank transfers | No |
+| PayNow in Singapore | No, but [your bank's emails can cover it](docs/singapore-paynow-setup.md) |
+| Cash and other bank transfers | No |
 | Bus and train gates | Leave them out. The fare often isn't known when you tap. |
 | Tapped with an Apple Watch | Don't count on it. Test yours. |
 | Refunds | Don't count on it. Enter them by hand. |
@@ -97,6 +101,7 @@ If you use Hoard, its action comes from another app. Your budget can sync throug
 | It only works unlocked | On iOS 27, turn on **Allow Running When Locked** in the shortcut's **Privacy** screen. |
 | Blank or `CHECK` instead of an amount | The payment details came late or not at all. Type it in. If it happens every time in Hoard, [try this fix](guides/singapore-and-global-banks.md#send-to-hoard). |
 | The same amount every time | You typed a number into the action. Replace it with **Shortcut Input › Amount**. |
+| A PayNow payment is missing | Taps never see PayNow. [Set up the email automation.](docs/singapore-paynow-setup.md#if-a-payment-isnt-logged) |
 | Two lines for one purchase | Look for a second automation, another device, or a bank alert for the same card. |
 | A bus or train fare is wrong | The fare is often set later. Log it from your statement. |
 
@@ -134,6 +139,37 @@ BankAlertParser.parse("You spent £4.50 at Sample Sandwiches", bank: .monzo)
 
 Pass the bank when you know which app sent the alert. Some wording doesn't name its bank, and the parser won't guess.
 
+### PayNow emails
+
+[paynow.ts](typescript/paynow.ts) reads PayNow and PayLah! alert emails from DBS, POSB, UOB and OCBC. It needs `parser.ts` beside it. In Swift, [PayNowEmailParser.swift](swift/Sources/BankAlertParser/PayNowEmailParser.swift) needs `BankAlertParser.swift`.
+
+```ts
+import { parsePayNowEmail } from './paynow.ts';
+
+parsePayNowEmail({
+  subject: 'UOB Personal Internet Banking Notification Alerts',
+  body: 'You made a PayNow transfer of SGD 12.50 to SAMPLE KOPI (UEN ending 123A) on your a/c ending 1234 at 2:32PM SGT, 10 Dec 26.',
+});
+// { ok: true, spend: { bank: 'UOB', kind: 'transfer', amount: '12.50', currency: 'SGD',
+//   payee: 'SAMPLE KOPI', cardLast4: null, method: 'PayNow',
+//   paidAt: '2026-12-10T14:32+08:00', reference: null } }
+
+parsePayNowEmail({ subject: 'PayNow', body: 'You have received SGD 12.50 via PayNow.' });
+// { ok: false, reason: 'not-a-spend' }
+```
+
+DBS emails leave out the year. Pass `receivedAt` to get a `paidAt` for them.
+
+[duplicates.ts](typescript/duplicates.ts) checks a payment against what you've already logged, including Apple Pay taps:
+
+| Result | Means | Do |
+|---|---|---|
+| `same` | Both emails carry the same bank reference | Skip it |
+| `possible` | Same amount within 3 minutes | Ask. It might be two coffees. |
+| `new` | Neither | Log it |
+
+UOB's emails have no reference, so a repeat of one is only ever `possible`.
+
 ### How one-time codes are kept out
 
 1. **Security check.** The whole message is checked first. Any hint of a code, PIN, password or approval request rejects it.
@@ -158,8 +194,9 @@ Both languages read the same files in [vectors](vectors):
 - `otp-rejection.json`: one-time codes, including disguised ones, in several languages
 - `spends.json`: alerts that should be read, and the exact result
 - `not-a-spend.json`: declines, refunds, pending payments, promotions and unclear amounts
+- `paynow-spends.json` and `paynow-ignored.json`: the same for PayNow emails, including incoming money
 
-The tests also drop codes into every position of every sample alert, then check that none reaches the output. The patterns on the bank alert page are tested too.
+The tests also drop codes into every position of every sample alert, then check that none reaches the output. The patterns on the bank alert and PayNow pages are tested too.
 
 `npm test` also checks every file in the repo for broken JSON and Markdown, dead links between pages, secrets and personal data. `npm run links` opens each web link.
 
@@ -167,6 +204,7 @@ The tests also drop codes into every position of every sample alert, then check 
 
 - **The sample alerts are made up.** Those marked `public-parser` follow wording found in other open-source parsers. Those marked `illustrative` are our best guess, including every Chase and Monzo sample. Your bank's text may differ.
 - **Passing tests cover these cases, not every code a bank could send.** A new phrasing could get past the first check. The other two are there for that, and they can miss too.
+- **PayNow emails keep a few known sentences.** Every DBS alert says "please login to digibank", which would normally reject it. The PayNow parser excuses three sentences, matched word for word and with no digits in them.
 - **Letters-only codes and unlabelled three-digit codes** can get through if they follow a real spend. If one sits inside the shop name, it would be kept as part of the name.
 
 Found a gap? [Here's how to report it safely.](CONTRIBUTING.md)

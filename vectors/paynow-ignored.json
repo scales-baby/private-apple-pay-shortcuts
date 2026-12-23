@@ -1,0 +1,272 @@
+[
+  {
+    "id": "dbs-incoming",
+    "subject": "digibank Alerts - You've received a transfer",
+    "text": "Dear Customer,\nYou have received SGD 75.20 via PayNow on 08 Nov 2026 21:55 SGT.\nFrom: ALEX DEMO\nTo: Your DBS/ POSB account ending 1234\nThank you for banking with us.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "dbs-incoming-plain-subject",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nYou have received SGD 75.20 via PayNow on 08 Nov 2026 21:55 SGT.\nFrom: ALEX DEMO\nTo: Your DBS/ POSB account ending 1234\nThank you for banking with us.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "uob-incoming",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You have received SGD 20.00 in your PayNow-linked account ending 1234 on 18-SEP-2026 5:33PM.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "ocbc-incoming",
+    "subject": "OCBC Alert: Money has been deposited in your account",
+    "text": "A deposit was made in your account. Here are the details:\nTime of deposit : 2:15 PM\nAmount : SGD 6.00",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "incoming-other-wording",
+    "subject": "PayNow",
+    "text": "ALEX DEMO paid SGD 50.00 to you via PayNow.",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "incoming-credited",
+    "subject": "PayNow",
+    "text": "SGD 50.00 from ALEX DEMO was credited to your account via PayNow.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "paid-into-own-account",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: ALEX DEMO\nTo: Your DBS/ POSB account ending 1234\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "paylah-refund",
+    "subject": "Transaction Alerts",
+    "text": "Transaction Alerts\nProblems viewing this email? Select \"always display images\".\nTransaction Ref: IP100000000000000003\nDear Sir / Madam,\nWe refer to your PayLah! Transfer dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time:\n18 Nov 12:15 (SGT)\nAmount:\nSGD 0.10\nFrom:\nSAMPLE RETURNS LTD\nTo:\nPayLah! Wallet (Mobile ending 1234)\nTo view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.\nPlease call DBS hotline immediately if this was an unauthorised transaction.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "paylah-top-up",
+    "subject": "Transaction Alerts",
+    "text": "Transaction Alerts\nProblems viewing this email? Select \"always display images\".\nTransaction Ref: IP100000000000000003\nDear Sir / Madam,\nWe refer to your PayLah! Top Up dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time:\n18 Nov 12:15 (SGT)\nAmount:\nSGD50.00\nFrom:\nDBS/POSB Account ending 1234\nTo:\nPayLah! Wallet (Mobile ending 1234)\nTo view your transactions, login to your PayLah! Wallet and select “History” at the bottom bar of the Home page. To manage your PayLah! notifications, select “Settings” then “Manage Notifications”.\nPlease call DBS hotline immediately if this was an unauthorised transaction.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "email-code",
+    "subject": "digibank Alert - Email OTP",
+    "text": "Your OTP is 482913. It expires in 5 minutes.",
+    "reason": "security"
+  },
+  {
+    "id": "code-in-the-subject",
+    "subject": "OTP 482913",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "security"
+  },
+  {
+    "id": "code-after-a-payment",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022\n482913",
+    "reason": "security"
+  },
+  {
+    "id": "code-before-a-payment",
+    "subject": "iBanking Alerts",
+    "text": "482913\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "security"
+  },
+  {
+    "id": "code-as-a-short-reference",
+    "subject": "iBanking Alerts",
+    "text": "Transaction Ref: 482913\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "security"
+  },
+  {
+    "id": "code-inside-a-known-sentence",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login with 482913 to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "security"
+  },
+  {
+    "id": "login-alert",
+    "subject": "digibank Alert - New login",
+    "text": "You have logged in to digibank from a new device on 18 Nov 11:57.",
+    "reason": "security"
+  },
+  {
+    "id": "payee-setup",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You have added ALEX DEMO as a new PayNow payee. If unauthorised, call 24/7 Fraud Hotline now",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "limit-change",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "Your PayNow daily limit was changed to SGD 1,000.00.",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "marketing",
+    "subject": "PayNow and win",
+    "text": "Make 5 PayNow transfers of SGD 20.00 and get S$5 cashback!",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "statement",
+    "subject": "Your eStatement is ready",
+    "text": "Your statement for November is ready for viewing.",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "failed",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has failed to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nAmount : SGD 12.34\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "was-unsuccessful",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. Please note that the transaction was unsuccessful.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "scheduled",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.\nThis transfer is scheduled.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "pending",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nThis transfer is pending.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "payment-request",
+    "subject": "PayNow",
+    "text": "ALEX DEMO sent you a payment request for SGD 20.00 via PayNow.",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "overseas-currency",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of THB 250.00 to SAMPLE CAFE BANGKOK on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "overseas-both-currencies",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.\nForeign currency amount: THB 5,000.00",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "foreign-currency-symbol",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.\nForeign currency amount: US$148.00",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "bare-dollar",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of $200.00 to SAMPLE TRADING PTE. LTD. (UEN ending 123A) on your a/c ending 1234 at 5:33PM SGT, 18 Sep 26. If unauthorised, call 24/7 Fraud Hotline now\nUOB EMAIL DISCLAIMER: Any person receiving this email and any attachment(s) contained, shall treat the information as confidential and not misuse, copy, disclose, distribute or retain the information in any way that amounts to a breach of confidentiality. If you are not the intended recipient, please delete all copies of this email from your computer system.",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "zero-amount",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD0.00\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "bad-grouping",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD1,23.00\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "code-where-the-amount-goes",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD 482913\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "amount-missing",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "amount-unreadable",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nAmount : SGD abc\nFrom your account : Sample Account (-0000)\nDescription : lunch\nReference number : 1000000000000017\n\nIf you have any questions, please call our Personal Banking hotline.",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "payee-missing",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "cut-short",
+    "subject": "UOB Personal Internet Banking Notification Alerts",
+    "text": "You made a PayNow transfer of SGD 200.00 to SAMPLE",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "subject-only",
+    "subject": "PayNow transfer made",
+    "text": "SGD 12.34",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "amount-cut-short",
+    "subject": "PayNow transfer made",
+    "text": "Dear Valued Customer\n\nThe following PayNow transfer has been made to SAMPLE TRADING PTE LTD using their Unique Entity Number (UEN) 000000000A.\n\nDate : 03 Mar 2026\nTime : 17:20 PM SGT\nAmount : SGD 12",
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "two-payments",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: SAM SAMPLE\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "forwarded",
+    "subject": "Fwd: iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "forwarded-in-the-body",
+    "subject": "iBanking Alerts",
+    "text": "---------- Forwarded message ---------\nDear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "raw-html",
+    "subject": "iBanking Alerts",
+    "text": "<p>Dear Customer,<br>We refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.<br>Date & Time: 18 Nov 11:57 (SGT)<br>Amount: SGD42.50<br>From: DBS Savings Account A/C ending 1234<br>To: ALEX DEMO (MOBILE ending 1234)<br>If unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.<br>Thank you for banking with us.<br>Yours faithfully<br>DBS Bank Ltd<br>This is an auto-generated message. Please do not reply to this email.<br>DBS Bank Ltd Co. Reg. No.: 196800306E April 2022</p>",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "card-alert",
+    "subject": "Card Transaction Alert",
+    "text": "Card Transaction Alert\nDate & Time: 23 DEC 14:05 (SGT)\nAmount: SGD8.40\nFrom: DBS/POSB card ending 1234\nTo: EXAMPLE NOODLES",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "bank-transfer-without-paynow",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your FAST Interbank Funds Transfer transaction dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: SAMPLE BANK Credit Card A/C ending 1234\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "too-long",
+    "subject": "iBanking Alerts",
+    "text": "Dear Customer,\nWe refer to your PAYNOW dated 18 Nov. We are pleased to confirm that the transaction was completed.\nDate & Time: 18 Nov 11:57 (SGT)\nAmount: SGD42.50\nFrom: DBS Savings Account A/C ending 1234\nTo: ALEX DEMO (MOBILE ending 1234)\nIf unauthorised, please call our DBS hotline. To view transaction details, please login to digibank.\nThank you for banking with us.\nYours faithfully\nDBS Bank Ltd\nThis is an auto-generated message. Please do not reply to this email.\nDBS Bank Ltd Co. Reg. No.: 196800306E April 2022 Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you.",
+    "reason": "unrecognised"
+  }
+]

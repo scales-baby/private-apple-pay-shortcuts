@@ -67,9 +67,10 @@ Hoard reads every amount as your home currency, so switch the automation off whe
 
 Your tap automation doesn't depend on these alerts. Lower them if you also want a nudge for online orders and physical cards.
 
-- **PayLah!** The PayLah! wallet pays by QR code, PayNow or online checkout, so there's no Wallet tap to catch. The separate [DBS TravelLah! Debit Card](https://www.dbs.com.sg/personal/cards/debit-cards/travellah) can go in Apple Pay, and its taps can be caught.
+- **PayLah!** The PayLah! wallet pays by QR code, PayNow or online checkout, so there's no Wallet tap to catch. Its [alert emails](../docs/singapore-paynow-setup.md) can be read instead. The separate [DBS TravelLah! Debit Card](https://www.dbs.com.sg/personal/cards/debit-cards/travellah) can go in Apple Pay, and its taps can be caught.
 - **TravelLah! overseas.** DBS charges this card in SGD, but a tap abroad may log the local amount, which Hoard would read as SGD. Switch the automation off while you travel. Log the SGD amount from PayLah!, under **View all transactions**.
-- **PayNow, SGQR and NETS.** These don't go through Wallet either. Log them by hand.
+- **PayNow.** It doesn't go through Wallet either, but your bank's alert emails can log it for you. Here's the [PayNow setup](../docs/singapore-paynow-setup.md).
+- **NETS QR.** Log it by hand.
 - **Buses and trains.** SimplyGo [works out the fare after you tap](https://simplygo.com.sg/faqs/cards-and-charms/simplygo/contactless-bank-cards/) and can combine several rides into one charge. Log it from your statement.
 
 Hoard also has notes for [DBS and POSB](https://hoard.scales.baby/dbs-expense-tracker) and for [OCBC and UOB](https://hoard.scales.baby/ocbc-uob-expense-tracker).

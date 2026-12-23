@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0
+
+24 December 2026
+
+- Added [PayNow setup](docs/singapore-paynow-setup.md): log PayNow payments from DBS, POSB, PayLah!, UOB and OCBC alert emails, with nothing to tap at checkout. Send them to Apple Notes, a CSV file or Hoard.
+- Added a PayNow email parser in TypeScript and Swift. It skips incoming money, one-time codes, scheduled payments, PayLah! top-ups and overseas transfers.
+- Added a duplicate check that works across PayNow emails, bank alerts and Apple Pay taps.
+- The existing recipes, and the results of `parseBankAlert`, haven't changed.
+
 ## 1.1.1
 
 24 December 2026
