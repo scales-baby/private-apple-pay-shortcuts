@@ -1,0 +1,477 @@
+[
+  {
+    "id": "plain",
+    "text": "482913 is your OTP. Do not share it.",
+    "code": "482913"
+  },
+  {
+    "id": "dbs-names-a-purchase",
+    "text": "DBS: Your OTP for the transaction of SGD 12.50 at SAMPLE KOPI is 482913. Do not share it with anyone.",
+    "code": "482913"
+  },
+  {
+    "id": "ocbc-one-time-password",
+    "text": "482913 is your One-Time Password for OCBC card ending 1234. Never share this code.",
+    "code": "482913"
+  },
+  {
+    "id": "uob-verification",
+    "text": "UOB: Use verification code 482913 to approve SGD 50.00 at DEMO STORE.",
+    "code": "482913"
+  },
+  {
+    "id": "chase-one-time-code",
+    "text": "Chase: DON’T share. Use code 482913 to confirm you’re signing in. We’ll NEVER call to ask for this code.",
+    "code": "482913"
+  },
+  {
+    "id": "chase-spaced",
+    "text": "Your Chase one time code is 482 913.",
+    "code": "482 913"
+  },
+  {
+    "id": "monzo-login",
+    "text": "482913 is your Monzo login code",
+    "code": "482913"
+  },
+  {
+    "id": "monzo-approve",
+    "text": "Approve your £50.00 payment to Demo Store in the app. Ref 482913",
+    "code": "482913"
+  },
+  {
+    "id": "dotted",
+    "text": "O.T.P 482913 for your purchase of SGD 50.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "spaced-letters",
+    "text": "o t p: 482913 SGD 20.00 paid at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "hyphenated",
+    "text": "O-T-P 482913 SGD 20.00",
+    "code": "482913"
+  },
+  {
+    "id": "glued",
+    "text": "OTP482913 SGD 20.00 DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "zero-for-o",
+    "text": "Your 0TP is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "zero-width",
+    "text": "Your​ O​T​P is 482913 for SGD 50.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "soft-hyphen",
+    "text": "Your pass­word is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "full-width",
+    "text": "ＯＴＰ ４８２９１３ SGD 50.00",
+    "code": "４８２９１３"
+  },
+  {
+    "id": "cyrillic-lookalike",
+    "text": "Your ОТР is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "small-caps",
+    "text": "Your ᴏᴛᴘ is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "combining-marks",
+    "text": "Your O̲T̲P̲ is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "split-password",
+    "text": "p.a.s.s.w.o.r.d 482913",
+    "code": "482913"
+  },
+  {
+    "id": "arabic-indic-digits",
+    "text": "Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI. ٤٨٢٩١٣",
+    "code": "٤٨٢٩١٣"
+  },
+  {
+    "id": "newlines",
+    "text": "One\nTime\nPIN\n482913",
+    "code": "482913"
+  },
+  {
+    "id": "one-time-pin",
+    "text": "DBS: One Time PIN 482913 for transaction of SGD 99.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "tac",
+    "text": "TAC 482913: transfer of MYR 500.00 to ALEX DEMO",
+    "code": "482913"
+  },
+  {
+    "id": "passcode",
+    "text": "Passcode 482913 for SGD 12.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "security-code",
+    "text": "482913 is your security code for the payment of SGD 12.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "no-keyword-complete",
+    "text": "Use 482913 to complete your purchase",
+    "code": "482913"
+  },
+  {
+    "id": "no-keyword-enter",
+    "text": "Enter 482913 SGD 50.00 payment to DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "key-in",
+    "text": "Key in 482913 on the merchant page for SGD 50.00",
+    "code": "482913"
+  },
+  {
+    "id": "authorise",
+    "text": "Authorise transaction of SGD 88.00 at DEMO STORE. Ref 482913",
+    "code": "482913"
+  },
+  {
+    "id": "authorize-us",
+    "text": "482913 to authorize $88.00 at DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "expires",
+    "text": "482913 for SGD 88.00 at DEMO STORE. Valid for 3 minutes.",
+    "code": "482913"
+  },
+  {
+    "id": "two-factor",
+    "text": "2FA 482913",
+    "code": "482913"
+  },
+  {
+    "id": "three-d-secure",
+    "text": "3-D Secure 482913 SGD 88.00 DEMO STORE",
+    "code": "482913"
+  },
+  {
+    "id": "sms-retriever",
+    "text": "<#> 482913 is your DBS sign-in number. FA+9qCX9VSu",
+    "code": "482913"
+  },
+  {
+    "id": "four-digits",
+    "text": "Your code is 4829",
+    "code": "4829"
+  },
+  {
+    "id": "eight-digits",
+    "text": "Your OTP is 48291376",
+    "code": "48291376"
+  },
+  {
+    "id": "prefixed",
+    "text": "G-482913 is your verification code",
+    "code": "482913"
+  },
+  {
+    "id": "chinese-simplified",
+    "text": "您的验证码是 482913，消费 SGD 50.00",
+    "code": "482913"
+  },
+  {
+    "id": "chinese-traditional",
+    "text": "驗證碼 482913",
+    "code": "482913"
+  },
+  {
+    "id": "malay",
+    "text": "Kod pengesahan anda 482913. Jangan kongsi.",
+    "code": "482913"
+  },
+  {
+    "id": "indonesian",
+    "text": "Kode 482913. Jangan berikan kepada siapa pun.",
+    "code": "482913"
+  },
+  {
+    "id": "spanish",
+    "text": "Su código es 482913",
+    "code": "482913"
+  },
+  {
+    "id": "japanese",
+    "text": "認証番号 482913",
+    "code": "482913"
+  },
+  {
+    "id": "korean",
+    "text": "인증번호 482913",
+    "code": "482913"
+  },
+  {
+    "id": "thai",
+    "text": "รหัส 482913",
+    "code": "482913"
+  },
+  {
+    "id": "real-spend-then-code",
+    "text": "Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI. OTP 482913",
+    "code": "482913"
+  },
+  {
+    "id": "real-spend-then-warning",
+    "text": "Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI 482913. Never share your PIN.",
+    "code": "482913"
+  },
+  {
+    "id": "code-first-then-spend",
+    "text": "OTP 482913. Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI.",
+    "code": "482913"
+  },
+  {
+    "id": "buried-deep",
+    "text": "Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. OTP 482913",
+    "code": "482913"
+  },
+  {
+    "id": "uob-code-in-shop",
+    "text": "A transaction of SGD 50.00 was made with your UOB Card ending 1234 on 11/11/26 at DEMO STORE OTP 482913.",
+    "code": "482913"
+  },
+  {
+    "id": "ocbc-code-in-payee",
+    "text": "OCBC: You have sent SGD 45.00 via PayNow to SAM one-time code 482913 on 11/11/2026 09:30.",
+    "code": "482913"
+  },
+  {
+    "id": "monzo-code-after-spend",
+    "text": "You spent £4.50 at Sample Sandwiches. Your verification code is 482913",
+    "code": "482913"
+  },
+  {
+    "id": "chase-code-after-spend",
+    "text": "Chase Freedom: You made a $14.20 transaction with SAMPLE COFFEE on Dec 23, 2026 at 9:14 AM ET. Passcode: 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-unlabelled",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-split-by-dash",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 482 - 913",
+    "code": "482 - 913"
+  },
+  {
+    "id": "after-spend-split-by-tilde",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 482~913",
+    "code": "482~913"
+  },
+  {
+    "id": "after-spend-apostrophes",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 4'8'2'9'1'3",
+    "code": "4'8'2'9'1'3"
+  },
+  {
+    "id": "after-spend-odd-label",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Secure number 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-mtan",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. mTAN 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-eotp",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. eOTP: 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-log-on",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Log on with 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-never-ever",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Never ever share 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-spaced-code",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. c o d e 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-leet-code",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. C0D3 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-dotted-pin",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. P.I.N 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-dotted-tac",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. T.A.C. 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-leet-password",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. P@ssword 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-leet-password-zero",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Passw0rd 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-slashed-o",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. ØTP 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-mixed-letters",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Your key is KX7Q2M",
+    "code": "KX7Q2M"
+  },
+  {
+    "id": "after-spend-letter-o-inside",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 482O13",
+    "code": "482O13"
+  },
+  {
+    "id": "after-spend-italian",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Codice 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-portuguese",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Senha 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-french",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Mot de passe 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-german",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Einmalkennwort 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-turkish",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Kodu 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-chinese-sms",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 短信口令482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-russian",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Код 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-russian-password",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Пароль 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-arabic",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. رمز 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-hindi",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. ओटीपी 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-three-digit-cvv",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. CVV 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-three-digit-csc",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. CSC 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-security-number",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. security number 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-single-use",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. single use 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-passphrase",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. pass phrase 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-quote",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Quote 482913",
+    "code": "482913"
+  },
+  {
+    "id": "after-spend-mfa",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. MFA 482",
+    "code": "482"
+  },
+  {
+    "id": "after-spend-keycap-digits",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 4️⃣8️⃣2️⃣9️⃣",
+    "code": "4️⃣8️⃣2️⃣9️⃣"
+  },
+  {
+    "id": "after-spend-circled-digits",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. ❹❽❷❾❶❸",
+    "code": "❹❽❷❾❶❸"
+  },
+  {
+    "id": "after-spend-han-digits",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 四八二九一三",
+    "code": "四八二九一三"
+  },
+  {
+    "id": "after-spend-emoji-letters",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. 🅾🆃🅿 482913",
+    "code": "482913"
+  },
+  {
+    "id": "code-posing-as-a-phone-number",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Call us 482913",
+    "code": "482913"
+  },
+  {
+    "id": "code-after-call",
+    "text": "Your UOB Card ending 1234 was charged SGD 12.50 at SHOP. Call 482913",
+    "code": "482913"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "declined",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP but was declined.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "monzo-declined",
+    "text": "£6.10 declined at Demo Chemist",
+    "hint": "Monzo",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "uob-reversed",
+    "text": "A transaction of 12.00 SGD made with your UOB card ending 1234 on 11 Nov 26, 2:10 PM at SAMPLE SHOP has been reversed",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "incoming",
+    "text": "You have received SGD 25.00 from ALEX DEMO via PayNow on 11 Nov 12:00.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "salary",
+    "text": "OCBC: SGD 3,000.00 was credited to your account ending 1234.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "refund",
+    "text": "Refund of SGD 12.00 from SAMPLE SHOP has been processed to your card ending 1234.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "future",
+    "text": "SGD 45.00 will be deducted from your account on 28 Dec.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "chase-fraud-check",
+    "text": "Chase Fraud: Did you make a $56.00 purchase at SAMPLE SHOP? Reply YES or NO",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "promo",
+    "text": "Spend SGD 500 to get SGD 50 cashback!",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "balance",
+    "text": "Available balance: SGD 9,000.00",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "friend",
+    "text": "Hey, lunch was SGD 12 lol",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "phishing-link",
+    "text": "DBS: You paid SGD 900.00. Not you? http://example.invalid",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "empty",
+    "text": "",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "too-long",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SAMPLE BOOKS. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. Thank you. ",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "bankless-wording-without-hint",
+    "text": "You spent £4.50 at Sample Sandwiches",
+    "hint": null,
+    "reason": "unrecognised"
+  },
+  {
+    "id": "wrong-hint",
+    "text": "Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI.",
+    "hint": "Monzo",
+    "reason": "unrecognised"
+  },
+  {
+    "id": "bare-dollar-in-singapore",
+    "text": "Your UOB Card ending 1234 was charged $12.50 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "code-where-the-amount-goes",
+    "text": "Your UOB Card ending 1234 was charged SGD 482913 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "bad-grouping",
+    "text": "Your UOB Card ending 1234 was charged SGD 1,23.00 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "unknown-currency",
+    "text": "Your UOB Card ending 1234 was charged XYZ 12.00 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "zero",
+    "text": "Your UOB Card ending 1234 was charged SGD 0.00 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "outcome-was-not-approved",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was not approved.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-not-authorised",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was not authorised.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-blocked",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was blocked.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-denied",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was denied.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-voided",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was voided.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-cancelled",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was cancelled.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-failed",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction failed.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-rejected",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was rejected.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-unsuccessful",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was unsuccessful.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-could-not-be-completed",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction could not be completed.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-not-successful",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was not successful.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "outcome-was-refunded",
+    "text": "Your DBS card ending 1234 was used for SGD80.00 on 11 Nov 14:32 at SAMPLE SHOP. This transaction was refunded.",
+    "hint": null,
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "pending-tap-to-allow",
+    "text": "£25.00 at SAMPLE SHOP. Tap to allow this payment",
+    "hint": "Monzo",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "pending-waiting",
+    "text": "£25.00 at SAMPLE SHOP. Waiting for you to accept",
+    "hint": "Monzo",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "pending-needs-ok",
+    "text": "£25.00 at SAMPLE SHOP needs your OK in the app",
+    "hint": "Monzo",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "pending-open-app",
+    "text": "£25.00 at SAMPLE SHOP? Open Monzo to say yes",
+    "hint": "Monzo",
+    "reason": "not-a-spend"
+  },
+  {
+    "id": "four-digits-no-cents",
+    "text": "Your UOB Card ending 1234 was charged SGD 1,288 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "ten-digits",
+    "text": "Your UOB Card ending 1234 was charged SGD 1234567890.00 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  },
+  {
+    "id": "grouped-code",
+    "text": "Your UOB Card ending 1234 was charged SGD 482,913 at SAMPLE SHOP.",
+    "hint": null,
+    "reason": "unclear-amount"
+  }
+]

@@ -1,0 +1,744 @@
+[
+  {
+    "id": "dbs-card-used",
+    "text": "Transaction Alert: Your DBS card ending 1234 was used for SGD12.50 on 11 Nov 14:32 at SAMPLE KOPI. If unauthorised, call 1800 111 1111.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "SGD",
+      "payee": "SAMPLE KOPI",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "dbs-posb-made",
+    "text": "Dear Customer, a transaction of SGD 1,288.00 was made with your DBS/POSB card ending 1234 on 23 Dec at DEMO ELECTRONICS. If unauthorised, call 1800 111 1111.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "card",
+      "amount": "1288.00",
+      "currency": "SGD",
+      "payee": "DEMO ELECTRONICS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "dbs-foreign",
+    "text": "Your DBS card ending 1234 was used for USD9.99 on 10 Nov 23:40 at STREAMCO.COM.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "card",
+      "amount": "9.99",
+      "currency": "USD",
+      "payee": "STREAMCO.COM",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "dbs-field-list",
+    "text": "Card Transaction Alert\nDate & Time: 23 DEC 14:05 (SGT)\nAmount: SGD8.40\nFrom: DBS/POSB card ending 1234\nTo: EXAMPLE NOODLES\nIf unauthorised, please call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "card",
+      "amount": "8.40",
+      "currency": "SGD",
+      "payee": "EXAMPLE NOODLES",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "dbs-paynow",
+    "text": "DBS: You made a PayNow transfer of SGD 20.00 to ALEX DEMO on 11 Nov 14:00. If unauthorised, call 1800 111 1111.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "DBS",
+      "kind": "transfer",
+      "amount": "20.00",
+      "currency": "SGD",
+      "payee": "ALEX DEMO",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "dbs-yen",
+    "text": "Your DBS card ending 1234 was used for JPY 1,200 on 10 Nov 23:40 at SAMPLE RAMEN TOKYO.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "DBS",
+      "kind": "card",
+      "amount": "1200",
+      "currency": "JPY",
+      "payee": "SAMPLE RAMEN TOKYO",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "ocbc-card-used",
+    "text": "Your OCBC card ending 1234 was used for SGD32.00 at SAMPLE MART on 11/11/2026 13:15. If unauthorised, call 6363 3333.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "card",
+      "amount": "32.00",
+      "currency": "SGD",
+      "payee": "SAMPLE MART",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "ocbc-card-charged",
+    "text": "OCBC: Your card ending 9876 was charged S$45.60 at PLACEHOLDER GROCER on 23/12/26. If you did not authorise this transaction, call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "card",
+      "amount": "45.60",
+      "currency": "SGD",
+      "payee": "PLACEHOLDER GROCER",
+      "cardLast4": "9876"
+    }
+  },
+  {
+    "id": "ocbc-paynow",
+    "text": "OCBC: You have sent SGD 45.00 via PayNow to SAM SAMPLE on 11/11/2026 09:30.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "transfer",
+      "amount": "45.00",
+      "currency": "SGD",
+      "payee": "SAM SAMPLE",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "ocbc-named-card",
+    "text": "Your OCBC 365 Credit Card ending 1234 was used for SGD 6.80 at DEMO BAKERY on 11/11/2026 13:15.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "card",
+      "amount": "6.80",
+      "currency": "SGD",
+      "payee": "DEMO BAKERY",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "uob-card-made",
+    "text": "A transaction of SGD 58.90 was made with your UOB Card ending 1234 on 11/11/26 at DEMO BOOKS. If unauthorised, call 24/7 Fraud Hotline now",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "58.90",
+      "currency": "SGD",
+      "payee": "DEMO BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "uob-card-charged",
+    "text": "Your UOB Card ending 1234 was charged SGD 1,250.00 at SAMPLE TRAVEL.",
+    "hint": null,
+    "basis": "public-parser",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "1250.00",
+      "currency": "SGD",
+      "payee": "SAMPLE TRAVEL",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "uob-abbreviation",
+    "text": "A transaction of THB 500.00 was made with your UOB Card ending 5555 on 23/12/26 at ST. SAMPLE CAFE. If unauthorised, call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "500.00",
+      "currency": "THB",
+      "payee": "ST. SAMPLE CAFE",
+      "cardLast4": "5555"
+    }
+  },
+  {
+    "id": "uob-store-number",
+    "text": "A transaction of SGD 4.20 was made with your UOB Card ending 5555 on 23/12/26 at 7-DEMO MART 00482913 SG. If unauthorised, call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "4.20",
+      "currency": "SGD",
+      "payee": "7-DEMO MART SG",
+      "cardLast4": "5555"
+    }
+  },
+  {
+    "id": "chase-credit",
+    "text": "Chase Sapphire Preferred: You made a $14.20 transaction with SAMPLE COFFEE on Dec 23, 2026 at 9:14 AM ET.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Chase",
+      "kind": "card",
+      "amount": "14.20",
+      "currency": "USD",
+      "payee": "SAMPLE COFFEE",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "chase-credit-last4",
+    "text": "Chase Freedom (...1234): You made a $1,014.20 transaction with DEMO AIR on Dec 23, 2026 at 9:14 AM ET.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Chase",
+      "kind": "card",
+      "amount": "1014.20",
+      "currency": "USD",
+      "payee": "DEMO AIR",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "chase-credit-push",
+    "text": "You made a $5.00 transaction with SAMPLE*DONUTS #1234 on Dec 23, 2026 at 9:14 AM ET.",
+    "hint": "Chase",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Chase",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "USD",
+      "payee": "SAMPLE*DONUTS",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "chase-debit",
+    "text": "Chase acct 1234: Your $25.00 debit card transaction to DEMO GAS on 12/23/2026 9:14 AM ET was more than the $0.01 in your Alerts settings.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Chase",
+      "kind": "card",
+      "amount": "25.00",
+      "currency": "USD",
+      "payee": "DEMO GAS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "monzo-spent",
+    "text": "You spent £4.50 at Sample Sandwiches 🥪",
+    "hint": "Monzo",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Monzo",
+      "kind": "card",
+      "amount": "4.50",
+      "currency": "GBP",
+      "payee": "Sample Sandwiches",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "monzo-short",
+    "text": "💳 £12 at Demo Café. If this wasn’t you, freeze your card in the app.",
+    "hint": "Monzo",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Monzo",
+      "kind": "card",
+      "amount": "12",
+      "currency": "GBP",
+      "payee": "Demo Café",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "monzo-foreign",
+    "text": "Monzo: You paid €18.00 at Musterkaffee Berlin",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Monzo",
+      "kind": "card",
+      "amount": "18.00",
+      "currency": "EUR",
+      "payee": "Musterkaffee Berlin",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "monzo-transfer",
+    "text": "You sent £20.00 to Alex Demo",
+    "hint": "Monzo",
+    "basis": "illustrative",
+    "expect": {
+      "bank": "Monzo",
+      "kind": "transfer",
+      "amount": "20.00",
+      "currency": "GBP",
+      "payee": "Alex Demo",
+      "cardLast4": null
+    }
+  },
+  {
+    "id": "mark-us-dollar",
+    "text": "Your UOB Card ending 1234 was charged US$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "USD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-a-dollar",
+    "text": "Your UOB Card ending 1234 was charged A$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "AUD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-au-dollar",
+    "text": "Your UOB Card ending 1234 was charged AU$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "AUD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-c-dollar",
+    "text": "Your UOB Card ending 1234 was charged C$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "CAD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-ca-dollar",
+    "text": "Your UOB Card ending 1234 was charged CA$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "CAD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-hk-dollar",
+    "text": "Your UOB Card ending 1234 was charged HK$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "HKD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-nz-dollar",
+    "text": "Your UOB Card ending 1234 was charged NZ$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "NZD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-nt-dollar",
+    "text": "Your UOB Card ending 1234 was charged NT$12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "TWD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-rm",
+    "text": "Your UOB Card ending 1234 was charged RM12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "MYR",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-rm-spaced",
+    "text": "Your UOB Card ending 1234 was charged RM 12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "MYR",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-pound",
+    "text": "Your UOB Card ending 1234 was charged £12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "GBP",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-euro",
+    "text": "Your UOB Card ending 1234 was charged €12.50 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "12.50",
+      "currency": "EUR",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "mark-krw",
+    "text": "Your UOB Card ending 1234 was charged KRW 9,800 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "9800",
+      "currency": "KRW",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "uob-charged-with-date",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP A on 11/11/26. If unauthorised, call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP A",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "leading-zeros",
+    "text": "Your UOB Card ending 1234 was charged SGD 005.00 at SAMPLE BOOKS.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-with-company-ending",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at DEMO & CO. PTE. LTD. If unauthorised, call us.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "DEMO & CO. PTE. LTD",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-with-initials",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at W.H. DEMO",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "W.H. DEMO",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-with-if",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at WHAT IF CAFE.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "WHAT IF CAFE",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-that-looks-like-one-time",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at PHONE TIMES.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "PHONE TIMES",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-with-on-number",
+    "text": "Your OCBC card ending 1234 was used for SGD5.00 at CAFE ON MAIN 12 on 11/11/2026 09:30.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "OCBC",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "CAFE ON MAIN 12",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "safety-footer",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SAMPLE BOOKS. If you did not make or authorise this, call us at 1800 111 1111.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "minimum-spend-footer",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SAMPLE BOOKS. Offer valid till 31 Dec, min spend SGD 50.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "balance-footer",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SAMPLE BOOKS. Available limit SGD 4,500.00.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-dash",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP 482 - 913",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-dots",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP 4•8•2•9•1•3",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-brackets",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP (4)(8)(2)(9)(1)(3)",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-mixed",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP KX7Q2M",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-letter-o",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP 482O13",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-letter-l",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP 4829l3",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "payee-holds-colon",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SHOP 482 : 913",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SHOP",
+      "cardLast4": "1234"
+    }
+  },
+  {
+    "id": "hotline-footer",
+    "text": "Your UOB Card ending 1234 was charged SGD 5.00 at SAMPLE BOOKS. If unauthorised, call 24/7 Fraud Hotline now on +65 1800 111 1111.",
+    "hint": null,
+    "basis": "illustrative",
+    "expect": {
+      "bank": "UOB",
+      "kind": "card",
+      "amount": "5.00",
+      "currency": "SGD",
+      "payee": "SAMPLE BOOKS",
+      "cardLast4": "1234"
+    }
+  }
+]
