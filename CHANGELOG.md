@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1
+
+24 December 2026
+
+- Corrected the POSB row in the [setup guide](guides/singapore-and-global-banks.md). Apple's Singapore list shows POSB Mastercard only. DBS stays Visa, Mastercard and American Express.
+- Added a note on using the DBS TravelLah! card overseas: a tap may log the local amount, while DBS charges in SGD.
+- The parser and the recipes haven't changed.
+
 ## 1.1.0
 
 24 December 2026

@@ -1,6 +1,6 @@
 {
   "name": "private-apple-pay-shortcuts",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Log Apple Pay taps and bank alerts on your own iPhone, without a bank login.",
   "license": "MIT",
