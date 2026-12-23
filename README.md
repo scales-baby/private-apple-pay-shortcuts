@@ -8,12 +8,14 @@ If you write code, there's also a small bank alert parser in TypeScript and Swif
 
 | You want to | Go to |
 |---|---|
+| Start with your country: Singapore, US, UK or Australia | [5-minute setup guide](guides/singapore-and-global-banks.md) |
+| Send taps to a budgeting app instead of a file | [Hoard setup](guides/singapore-and-global-banks.md#send-to-hoard). Hoard is our own app. |
 | Log taps on iOS 27 | [iOS 27 recipe](recipes/ios-27-shared-automation.md) |
 | Log taps on iOS 26 | [iOS 26 recipe](recipes/ios-26-hand-built.md) |
 | Catch online and physical card spending too | [Bank alert recipe](recipes/bank-alerts.md) |
 | Use the parser in your own app | [For developers](#for-developers) |
 
-The result is a plain CSV that opens in Numbers or Excel:
+The iOS recipes give you a plain CSV that opens in Numbers or Excel:
 
 ```csv
 2026-12-23 09:14,"SAMPLE KOPI","S$4.20","Everyday Card"
@@ -48,7 +50,7 @@ Some taps also arrive late, or without an amount. Compare the file with your sta
 | Who holds your transactions | You | You, the app and its data provider | You, the app and its data provider |
 | Online and physical cards | Only through bank alerts | Yes | Yes |
 | Past transactions | No | Usually | Usually |
-| Setup | 10 to 15 minutes by hand | A few taps | A few taps |
+| Setup | 5 to 15 minutes by hand | A few taps | A few taps |
 | What breaks it | Late or missing payment details, or a change by Apple or your bank | Consent runs out | Your bank changes its site or blocks the login |
 
 Bank sync catches more and takes less work. Many banks now offer the consent version, which doesn't share your password. This repo is for people who'd rather not connect anything, or whose bank gives them no good option.
@@ -59,6 +61,57 @@ Bank sync catches more and takes less work. Many banks now offer the consent ver
 - A file saved under **On My iPhone** stays on the phone, apart from your own device backups.
 - A file saved in **iCloud Drive** is copied to Apple's servers. That's handy, but it isn't strictly on-device.
 - The parser does no networking and no logging, and it uses no third-party packages.
+
+## Troubleshooting and privacy FAQ
+
+### Can Shortcuts see my card number or bank password?
+
+These recipes never ask for or handle either one. The tap trigger offers the card's name, the shop and the amount. We know of no card number field, though Apple doesn't publish the full list. You never type a bank password, because nothing here connects to a bank.
+
+Apple says it [doesn't store your original card number](https://support.apple.com/en-us/101554), and that shops [never receive it](https://support.apple.com/guide/iphone/make-purchases-with-apple-pay-iphbd4cf42b4/ios).
+
+The optional [bank alert recipe](recipes/bank-alerts.md) is different. It reads the alert's text, which can include the last four digits of your card, so it checks for one-time codes first.
+
+### How do I test it in 30 seconds?
+
+If you built the CSV or Notes version:
+
+1. Turn on Airplane Mode, and check that Wi-Fi is off.
+2. Open the automation and press play.
+3. Open your file or note. A new line with a blank shop means saving works, even with no connection. Delete that line.
+4. Turn Airplane Mode off.
+
+This doesn't test the tap itself. For that, buy one small thing and check again. With Hoard, skip the dry run and go straight to the small purchase.
+
+### How do I check that nothing leaves my phone?
+
+Read the actions. There are only a few, and you added each one. None should be **Get Contents of URL**, or send a message or an email. Then check where you save: iCloud Drive and iCloud Notes are copied to Apple's servers, and **On My iPhone** isn't.
+
+If you use Hoard, its action comes from another app. Your budget can sync through your own iCloud, and Hoard may fetch public exchange rates without sending anything from your budget. The [privacy policy](https://hoard.scales.baby/privacy) has the detail.
+
+### Why didn't my tap show up?
+
+| What you see | Try this |
+|---|---|
+| Nothing at all | Check that the automation is on, your card is selected, and it can run without asking. |
+| It only works unlocked | On iOS 27, turn on **Allow Running When Locked** in the shortcut's **Privacy** screen. |
+| Blank or `CHECK` instead of an amount | The payment details came late or not at all. Type it in. If it happens every time in Hoard, [try this fix](guides/singapore-and-global-banks.md#send-to-hoard). |
+| The same amount every time | You typed a number into the action. Replace it with **Shortcut Input › Amount**. |
+| Two lines for one purchase | Look for a second automation, another device, or a bank alert for the same card. |
+| A bus or train fare is wrong | The fare is often set later. Log it from your statement. |
+
+There's more in the [iOS 27](recipes/ios-27-shared-automation.md#fix-a-tap-that-didnt-land) and [iOS 26](recipes/ios-26-hand-built.md#fix-a-tap-that-didnt-land) recipes.
+
+### What can I do with the numbers?
+
+Hoard, our budgeting app, has free calculators that run in your browser. There's no sign-up, and what you type isn't saved or sent.
+
+- [Can I afford this?](https://hoard.scales.baby/can-i-afford-this) shows what a purchase leaves for each day until payday.
+- [Paycheck budget calculator](https://hoard.scales.baby/paycheck-budget-calculator) shows what's safe to spend after bills.
+
+## Prefer an app to a file?
+
+[Hoard](https://hoard.scales.baby) is a calm budgeting app for iPhone, from the same maker as this repo. Your taps can go [straight into it](guides/singapore-and-global-banks.md#send-to-hoard), and it shows what's left after bills and savings. It's free to download, with no account and no bank login.
 
 ## For developers
 
@@ -108,6 +161,8 @@ Both languages read the same files in [vectors](vectors):
 
 The tests also drop codes into every position of every sample alert, then check that none reaches the output. The patterns on the bank alert page are tested too.
 
+`npm test` also checks every file in the repo for broken JSON and Markdown, dead links between pages, secrets and personal data. `npm run links` opens each web link.
+
 ### What this doesn't prove
 
 - **The sample alerts are made up.** Those marked `public-parser` follow wording found in other open-source parsers. Those marked `illustrative` are our best guess, including every Chase and Monzo sample. Your bank's text may differ.
@@ -126,4 +181,4 @@ Apple, Apple Pay, iPhone and Shortcuts are trademarks of Apple Inc. This project
 
 ---
 
-<sub>Maintained by the maker of Hoard, a calm, no-bank-login iPhone budgeting app at [hoard.scales.baby](https://hoard.scales.baby).</sub>
+<sub>From the maker of Hoard, a calm iPhone budgeting app with no bank login: [hoard.scales.baby](https://hoard.scales.baby).</sub>

@@ -26,6 +26,12 @@ This is the most important thing you can report. Add the rewritten message to `v
 
 Templates must start at `^` or `{PRE}`, and must name the bank or set `needsHint`. Please don't loosen a security pattern to make a spend pass.
 
+## You're changing a page
+
+Run `npm run lint`. It checks headings, tables, links between pages and the version number, and it looks for secrets and personal data. Use a comma or a full stop where you'd put a long dash. Run `npm run links` if you added a web link.
+
+Text files only, please. Screenshots can show more than you meant to share.
+
 ## A recipe step is wrong
 
 Tell us your iOS version, your country, and what the screen said. For missed taps, a count helps: how many you made, how many landed, and how many had no amount.
