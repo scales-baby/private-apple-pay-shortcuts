@@ -1,10 +1,27 @@
 # Private Apple Pay & Bank Alert Expense Parsing (Zero Bank Logins, 100% On-Device)
 
+[![Release](https://img.shields.io/github/v/release/scales-baby/private-apple-pay-shortcuts)](https://github.com/scales-baby/private-apple-pay-shortcuts/releases/latest)
+[![Tests](https://github.com/scales-baby/private-apple-pay-shortcuts/actions/workflows/test.yml/badge.svg)](https://github.com/scales-baby/private-apple-pay-shortcuts/actions/workflows/test.yml)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+
 Log your Apple Pay taps to a file you own, using only Apple's Shortcuts app. No bank password, no account, no server. It stays on your phone if you save the file there. iCloud Drive is optional.
 
 In Singapore, you can also log PayNow payments from your bank's alert emails.
 
 If you write code, there's also a small bank alert parser in TypeScript and Swift. It throws one-time codes away before it reads anything else, and it comes with test messages so you can check that yourself.
+
+**Rather use an app?** [**Get Hoard on the App Store**](https://apps.apple.com/app/id6787685706?pt=127315375&ct=github-shortcuts&mt=8), our calm budgeting app for iPhone. It's free to download, with no account and no bank login. See more at [hoard.scales.baby](https://hoard.scales.baby), or start with [moving on from Seedly](https://hoard.scales.baby/seedly-alternative) if you tracked your spending there.
+
+## New in v1.2.0: PayNow in Singapore
+
+A tap automation never sees PayNow. Your bank can email you about it, though, and your iPhone can log the payment from that email, with nothing to tap at checkout. [Set it up here.](docs/singapore-paynow-setup.md)
+
+- **Banks:** alert emails from DBS, POSB, PayLah!, UOB and OCBC.
+- **Saves to:** Apple Notes, a CSV file or Hoard.
+- **Skips:** incoming money, one-time codes, scheduled payments and PayLah! top-ups.
+- **For developers:** a [PayNow email parser](#paynow-emails) in TypeScript and Swift, with a duplicate check. All 363 Node tests and 13 Swift tests pass.
+
+Banks only email you above a set amount. At DBS, POSB and UOB, transfer alerts start at S$100, so [lower it if you can](docs/singapore-paynow-setup.md#check-that-your-bank-emails-you). Our sample emails are made up, so check your first real payment.
 
 ## Pick your path
 
@@ -117,6 +134,10 @@ Hoard, our budgeting app, has free calculators that run in your browser. There's
 ## Prefer an app to a file?
 
 [Hoard](https://hoard.scales.baby) is a calm budgeting app for iPhone, from the same maker as this repo. Your taps can go [straight into it](guides/singapore-and-global-banks.md#send-to-hoard), and it shows what's left after bills and savings. It's free to download, with no account and no bank login.
+
+[**Get Hoard on the App Store**](https://apps.apple.com/app/id6787685706?pt=127315375&ct=github-shortcuts&mt=8)
+
+Used Seedly before? [Here's how to carry on](https://hoard.scales.baby/seedly-alternative) with today's cash and the bills due before payday.
 
 ## For developers
 
